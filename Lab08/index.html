@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LAB 08 - Cursos</title>
+</head>
+
+<link rel="stylesheet" href="styles.css">
+
+<body>
+    <h2>Lista de Cursos</h2>
+    <ul id="lista"></ul>
+
+    <h2>Registrar curso</h2>
+
+    <form id="curso-form">
+        <input type="hidden" id="id">
+
+        <label>Código</label>
+        <input type="text" id="codigo" required>
+
+        <label>Nombre del curso</label>
+        <input type="text" id="nombre" required>
+
+        <label>Créditos</label>
+        <input type="number" id="creditos" required min="1" max="10">
+
+        <button type="submit" id="btn-save">Guardar</button>
+        <button type="button" id="btn-cancel" style="display:none;">Cancelar</button>
+
+        <div id="status"></div>
+    </form>
+
+    <!-- Supabase + Lógica -->
+    <script type="module" src="./app.js"></script>
+</body>
+</html>
